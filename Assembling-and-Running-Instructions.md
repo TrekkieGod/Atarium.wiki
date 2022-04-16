@@ -8,3 +8,9 @@ It may be beneficial to ask dasm to be more verbose about anything it encounters
 ```bash
 dasm <source> -f3 -v5 -o<output>.bin
 ```
+
+# Running the outut
+You can simply load the bin file from Stella's UI, but if running on the command-line you can also directly launch it right after assembling:
+```bash
+stella <output>.bin
+```
